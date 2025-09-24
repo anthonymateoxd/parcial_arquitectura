@@ -1,0 +1,191 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\ConexionSqlLocal001\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|d:\\c#\\conexionsqllocal001\\pruebaconexion001\\vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|solutionrelative:pruebaconexion001\\vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|d:\\c#\\conexionsqllocal001\\pruebaconexion001\\vista\\dashborad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|solutionrelative:pruebaconexion001\\vista\\dashborad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|d:\\c#\\conexionsqllocal001\\pruebaconexion001\\clases\\clase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|solutionrelative:pruebaconexion001\\clases\\clase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|d:\\c#\\conexionsqllocal001\\pruebaconexion001\\vista\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|solutionrelative:pruebaconexion001\\vista\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|d:\\c#\\conexionsqllocal001\\pruebaconexion001\\vista\\dashborad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|solutionrelative:pruebaconexion001\\vista\\dashborad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|d:\\c#\\conexionsqllocal001\\pruebaconexion001\\vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|solutionrelative:pruebaconexion001\\vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|d:\\c#\\conexionsqllocal001\\pruebaconexion001\\vista\\primero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|solutionrelative:pruebaconexion001\\vista\\primero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|d:\\c#\\conexionsqllocal001\\pruebaconexion001\\vista\\sensor1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|solutionrelative:pruebaconexion001\\vista\\sensor1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|d:\\c#\\conexionsqllocal001\\pruebaconexion001\\vista\\sensor1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{34ABAD10-33B8-4A30-B18A-000DB5C182CD}|PruebaConexion001\\PruebaConexion001.csproj|solutionrelative:pruebaconexion001\\vista\\sensor1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 118,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Form1.cs",
+              "RelativeDocumentMoniker": "PruebaConexion001\\Vista\\Form1.cs",
+              "ToolTip": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PruebaConexion001\\Vista\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:51:59.262Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashBorad.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\DashBorad.cs",
+              "RelativeDocumentMoniker": "PruebaConexion001\\Vista\\DashBorad.cs",
+              "ToolTip": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\DashBorad.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PruebaConexion001\\Vista\\DashBorad.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:40:18.2Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Login.cs",
+              "RelativeDocumentMoniker": "PruebaConexion001\\Vista\\Login.cs",
+              "ToolTip": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Login.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PruebaConexion001\\Vista\\Login.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T02:30:34.558Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Form1.cs",
+              "RelativeDocumentMoniker": "PruebaConexion001\\Vista\\Form1.cs",
+              "ToolTip": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Form1.cs",
+              "RelativeToolTip": "PruebaConexion001\\Vista\\Form1.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAAwI0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:47:36.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Clase.cs",
+              "DocumentMoniker": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Clases\\Clase.cs",
+              "RelativeDocumentMoniker": "PruebaConexion001\\Clases\\Clase.cs",
+              "ToolTip": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Clases\\Clase.cs",
+              "RelativeToolTip": "PruebaConexion001\\Clases\\Clase.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwGEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:44:12.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Primero.cs",
+              "DocumentMoniker": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Primero.cs",
+              "RelativeDocumentMoniker": "PruebaConexion001\\Vista\\Primero.cs",
+              "ToolTip": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Primero.cs",
+              "RelativeToolTip": "PruebaConexion001\\Vista\\Primero.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAlwB0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:43:15.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashBorad.cs",
+              "DocumentMoniker": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\DashBorad.cs",
+              "RelativeDocumentMoniker": "PruebaConexion001\\Vista\\DashBorad.cs",
+              "ToolTip": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\DashBorad.cs",
+              "RelativeToolTip": "PruebaConexion001\\Vista\\DashBorad.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAxwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:40:22.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sensor1.cs",
+              "DocumentMoniker": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Sensor1.cs",
+              "RelativeDocumentMoniker": "PruebaConexion001\\Vista\\Sensor1.cs",
+              "ToolTip": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Sensor1.cs",
+              "RelativeToolTip": "PruebaConexion001\\Vista\\Sensor1.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:40:16.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Sensor1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Sensor1.cs",
+              "RelativeDocumentMoniker": "PruebaConexion001\\Vista\\Sensor1.cs",
+              "ToolTip": "D:\\C#\\ConexionSqlLocal001\\PruebaConexion001\\Vista\\Sensor1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PruebaConexion001\\Vista\\Sensor1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:40:14.803Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 319,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 319,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
